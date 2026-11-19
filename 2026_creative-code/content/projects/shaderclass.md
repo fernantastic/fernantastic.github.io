@@ -58,7 +58,7 @@ The editor uses Monaco and a custom WebGL2 renderer, resolving GLSL via an autom
 
 ## Sketch library 
 
-The sketches are collected in a library. Teachers can categorize examples for students to learn from and students can choose to show their work to the class library.
+The teacher can categorize examples for students to learn from and students can choose to highlight their own work onto a shared class library.
 
 {{< img "projects/shaderclass/shader-library.jpg" "" >}}
 
@@ -69,16 +69,29 @@ Special collaborative rooms let students edit a shader together and see everyone
 
 {{< loopvideo "sphere" "" >}}
 
+
 ## A learning platform 
 
-The platform also includes classroom material and articles so students have access to resources in a single place.
+The platform also includes tools for visualizing code visually and classroom material, articles and additional resources.
 
+{{< img "projects/shaderclass/debugging.jpg" "" >}}
 {{< img "projects/shaderclass/help-panel.jpg" "" >}}
 
-Creating the page was possible with LLMs for creating the scaffolding, with targeted prompts based on my experience building tools and creative software. 
+
+## Timeline animation
+
+A tool for editing into a video lets students create audiovisual projects with their shaders.
+
+{{< img "projects/shaderclass/demo-editor.jpg" "" >}}
+
+## AI Use
+
+Using LLMs in creating the tool allowed for creating the scaffolding and adding features students requested live, with targeted prompts based on my experience building tools and creative software. 
 
 {{< loopvideo "palette" "" >}}
 
 ## Find out more
 
+ - **Try a preview version of the platform:**
+   - [https://shaderclass-demo.pages.dev](https://shaderclass-demo.pages.dev/browse?list=professor)
  - [Syllabus for **Shaders Demystified: Graphics code as material for visual artists** ](https://docs.google.com/document/d/16ke5wh2Y4fNhdk2Cvqo_5nPw9pt13BHWr1lsWbldQPo/edit?usp=sharing)
