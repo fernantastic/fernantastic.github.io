@@ -17,6 +17,7 @@ Monaco Editor
 Yjs / WebSockets
 Cloudflare Pages
 D1 / Durable Objects / R2
+Codex
 """
 description = """
 I created a live visual coding sketchbook where students can **edit GLSL code and collaborate on visual sketches in the browser.**
