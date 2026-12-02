@@ -20,7 +20,8 @@
     data-pdf="{{ .Params.pdf_path }}"
     data-slug="{{ .File.ContentBaseName }}"></template>
   <script>
-    if (new URLSearchParams(location.search).has("write")) {
+    const params = new URLSearchParams(location.search);
+    if (params.has("edit") || params.has("write")) {
       import({{ "js/portfolio-write.js" | relURL }});
     }
   </script>
