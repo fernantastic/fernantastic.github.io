@@ -1,8 +1,8 @@
 +++
 draft = false
-title = "Educational Platform for Learning Shaders"
+title = "Open-Source Learning Platform for Shader Art"
 home_img = "projects/shaderclass/shadereditor.png"
-home_title = "Class and Online Shader Editor: Shaders for the Rest of Us"
+home_title = "10-week Shaders Course and Open-Source Learning Platform"
 home_subtitle = "Teaching, Creative Software, Three/WebGL"
 side = """
 Roles:
@@ -27,8 +27,11 @@ Built for my 10-week shader class **Shaders Demystified: Graphics code as materi
 It started as a tool for my experiments and grew into a classroom app with student galleries, collaborative editing and creative coding tools.
 
 ## Live Demo
-### Play with an online version of the platform here:
+### See an online demo here:
   - [https://shaderclass-demo.pages.dev](https://shaderclass-demo.pages.dev/browse?list=professor)
+
+### Open Source repository at:
+  - [https://github.com/fernantastic/shadertown](https://github.com/fernantastic/shadertown)
 
 ### Features
 

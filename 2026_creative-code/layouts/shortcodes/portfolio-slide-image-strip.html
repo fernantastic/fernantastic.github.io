@@ -1,0 +1,27 @@
+{{- $title := .Get "title" -}}
+{{- $images := split (.Get "images" | default "") "," -}}
+{{- $videos := split (.Get "videos" | default "") "," -}}
+{{- $columns := $images -}}
+{{- if gt (len $videos) (len $images) -}}{{- $columns = $videos -}}{{- end -}}
+{{- $descriptions := split (.Get "alts" | default "") "|" -}}
+<section{{ if eq (.Get "hidden") true }} hidden{{ end }} data-portfolio-write="{{ partial "portfolio-write-data.html" . | jsonify }}" class="portfolio-slide portfolio-slide-image-strip" aria-label="{{ $title }}">
+  {{ partial "portfolio-title-callout.html" . }}
+  {{ range $index, $_ := $columns }}
+    {{ $src := "" }}
+    {{ if lt $index (len $images) }}
+      {{ $src = index $images $index | strings.TrimSpace }}
+    {{ end }}
+    {{ $alt := "" }}
+    {{ if lt $index (len $descriptions) }}
+      {{ $alt = index $descriptions $index | strings.TrimSpace }}
+    {{ end }}
+    {{ $video := "" }}
+    {{ if lt $index (len $videos) }}
+      {{ $video = index $videos $index | strings.TrimSpace }}
+    {{ end }}
+    {{ if not (or $src $video) }}
+      {{ errorf "%s: portfolio-slide-image-strip requires an image or video for every column" $.Position }}
+    {{ end }}
+    <div>{{ partial "portfolio-slide-visual.html" (dict "image" $src "alt" $alt "video" $video) }}</div>
+  {{ end }}
+</section>

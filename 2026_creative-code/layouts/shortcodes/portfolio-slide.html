@@ -1,0 +1,17 @@
+{{ $feature := or (.Get "image") (.Get "video") }}
+<section{{ if eq (.Get "hidden") true }} hidden{{ end }} data-portfolio-write="{{ partial "portfolio-write-data.html" . | jsonify }}" class="portfolio-slide{{ if $feature }} portfolio-slide-feature{{ end }}">
+  {{ partial "portfolio-title-callout.html" . }}
+  {{ partial "portfolio-slide-visual.html" (dict "image" (.Get "background") "video" (.Get "background_video") "alt" "" "class" "portfolio-slide-background") }}
+  <div class="portfolio-slide-content">
+    {{ with .Get "eyebrow" }}<p class="portfolio-slide-eyebrow">{{ . }}</p>{{ end }}
+    <h2>{{ .Get "title" }}</h2>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+  {{ if $feature }}
+    <figure class="portfolio-slide-media">
+      {{ partial "portfolio-slide-visual.html" (dict "image" (.Get "image") "video" (.Get "video") "alt" (.Get "alt") "class" "portfolio-slide-image") }}
+      {{ partial "portfolio-slide-visual.html" (dict "image" (.Get "detail") "video" (.Get "detail_video") "alt" (.Get "detail_alt") "class" "portfolio-slide-detail") }}
+      {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+  {{ end }}
+</section>

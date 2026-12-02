@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ .Site.Language.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} · {{ .Site.Title }}</title>
+  <link rel="stylesheet" href="{{ "css/portfolio.css" | absURL }}">
+</head>
+<body>
+  <header class="portfolio-toolbar">
+    <a href="{{ (.Params.pdf_path | default "portfolio/portfolio.pdf") | absURL }}" download>Save to PDF</a>
+  </header>
+  <main class="portfolio">
+    {{ .Content }}
+  </main>
+  <template id="portfolio-write-config"
+    data-media="{{ partialCached "portfolio-media-catalog.html" "static" | jsonify }}"
+    data-route="{{ .RelPermalink }}"
+    data-title="{{ .Title }}"
+    data-pdf="{{ .Params.pdf_path }}"
+    data-slug="{{ .File.ContentBaseName }}"></template>
+  <script>
+    if (new URLSearchParams(location.search).has("write")) {
+      import({{ "js/portfolio-write.js" | relURL }});
+    }
+  </script>
+</body>
+</html>

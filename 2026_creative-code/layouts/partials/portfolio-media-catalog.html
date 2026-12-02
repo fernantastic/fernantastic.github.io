@@ -1,0 +1,10 @@
+{{- $media := slice -}}
+{{- range os.ReadDir . -}}
+  {{- $path := path.Join $ .Name -}}
+  {{- if .IsDir -}}
+    {{- $media = union $media (partial "portfolio-media-catalog.html" $path) -}}
+  {{- else if in (slice ".avif" ".gif" ".jpeg" ".jpg" ".png" ".svg" ".webp" ".mp4" ".webm" ".ogv" ".mov" ".m4v") (lower (path.Ext .Name)) -}}
+    {{- $media = $media | append (strings.TrimPrefix "static/" $path) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $media -}}

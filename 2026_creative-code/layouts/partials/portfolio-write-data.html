@@ -1,0 +1,5 @@
+{{- $body := "" -}}
+{{- if ne .Name "portfolio-slide-columns" -}}
+  {{- $body = strings.TrimSpace .Inner -}}
+{{- end -}}
+{{- return (dict "type" .Name "params" .Params "body" $body) -}}

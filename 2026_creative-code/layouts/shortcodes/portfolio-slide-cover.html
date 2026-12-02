@@ -1,0 +1,6 @@
+<section{{ if eq (.Get "hidden") true }} hidden{{ end }} data-portfolio-write="{{ partial "portfolio-write-data.html" . | jsonify }}" class="portfolio-slide portfolio-slide-cover">
+  {{ partial "portfolio-title-callout.html" . }}
+  {{ partial "portfolio-slide-visual.html" (dict "image" (.Get "background") "video" (.Get "background_video") "alt" (.Get "alt") "class" "portfolio-slide-background") }}
+  <h2>{{ .Get "title" }}</h2>
+  {{ with .Get "footer" }}<p>{{ . | $.Page.RenderString }}</p>{{ end }}
+</section>

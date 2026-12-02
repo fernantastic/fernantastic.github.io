@@ -1,0 +1,14 @@
+{{- $pattern := `(?s)<article data-portfolio-write="[^"]*" class="portfolio-slide-item">.*?</article>` -}}
+{{- $cards := findRE $pattern .Inner -}}
+{{- $body := replaceRE $pattern "" .Inner | strings.TrimSpace -}}
+{{- $data := dict "type" .Name "params" .Params "body" $body -}}
+<section{{ if eq (.Get "hidden") true }} hidden{{ end }} data-portfolio-write="{{ $data | jsonify }}" class="portfolio-slide portfolio-slide-columns">
+  {{ partial "portfolio-title-callout.html" . }}
+  <h2>{{ .Get "title" }}</h2>
+  <div class="portfolio-slide-items">
+    {{ range $cards }}{{ . | safeHTML }}{{ end }}
+  </div>
+  {{ with $body }}
+    <div class="portfolio-columns-copy">{{ . | $.Page.RenderString (dict "display" "block") }}</div>
+  {{ end }}
+</section>

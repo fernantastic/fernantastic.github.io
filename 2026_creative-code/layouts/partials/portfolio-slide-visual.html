@@ -1,0 +1,16 @@
+{{- $class := .class | default "" -}}
+{{- $alt := .alt | default "" -}}
+{{- $videoClass := $class -}}
+{{- $imageClass := $class -}}
+{{- if and .image .video -}}
+  {{- $videoClass = strings.TrimSpace (print $class " portfolio-slide-loop") -}}
+  {{- $imageClass = strings.TrimSpace (print $class " portfolio-slide-poster") -}}
+{{- end -}}
+{{- with .video }}
+  <video class="{{ $videoClass }}" autoplay muted loop playsinline{{ with $.image }} poster="{{ . | absURL }}"{{ end }}{{ with $alt }} aria-label="{{ . }}"{{ end }}>
+    <source src="{{ . | absURL }}">
+  </video>
+{{- end }}
+{{- with .image }}
+  <img class="{{ $imageClass }}" src="{{ . | absURL }}" alt="{{ $alt }}">
+{{- end }}

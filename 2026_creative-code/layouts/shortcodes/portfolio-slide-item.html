@@ -1,0 +1,16 @@
+<article data-portfolio-write="{{ partial "portfolio-write-data.html" . | jsonify }}" class="portfolio-slide-item">
+  {{ partial "portfolio-slide-visual.html" (dict "image" (.Get "image") "alt" (.Get "alt") "video" (.Get "video")) }}
+  <h3>{{ .Get "title" }}</h3>
+  <div class="portfolio-card-copy">
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    {{ with strings.TrimSpace (.Get "link" | default "") }}
+      {{ $href := . }}
+      {{ if not (findRE `^[a-zA-Z][a-zA-Z0-9+.-]*:|^//` .) }}
+        {{ $href = strings.TrimPrefix "/" . | relURL }}
+      {{ end }}
+      {{ if or (findRE `(?i)^https?://` $href) (not (findRE `^[a-zA-Z][a-zA-Z0-9+.-]*:|^//` $href)) }}
+        <a href="{{ $href }}" aria-label="View project: {{ $.Get "title" }}">View project</a>
+      {{ end }}
+    {{ end }}
+  </div>
+</article>
