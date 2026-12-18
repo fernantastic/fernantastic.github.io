@@ -1,7 +1,8 @@
 +++
 draft = false
 title = ""
-url = "/cv/"
+url = "/cv_google/"
+type = "cv"
 no_sidebar = true
 side = """
 """
@@ -18,38 +19,95 @@ LinkedIn:&emsp;[fernando-ramallo-b27b12291](https://www.linkedin.com/in/fernando
 Website:&emsp;[http://byfernando.com](http://byfernando.com)  
 {{< /cv-header >}}
 
-I'm an expert **Games Developer and Technical Artist** with 15+ years of experience in the **Games, XR and Creative Tech** industries developing realtime audiovisual experiences, museum displays, art installations, videogames and creative software.
+I'm an expert **technical artist, creative technologist and game developer** with 15+ years of experience creating real-time audiovisual experiences, interactive installations, video games and creative software.
 
-My work has been featured in museums and festivals worldwide and I collaborated with companies like **CTRL-Labs, Google, and Meta** to develop new creative experiences.
+My work has been exhibited in museums and festivals worldwide and I've collaborated with organizations including **Google, Meta and CTRL-Labs** to develop new creative experiences.
 
-I believe in human-centered uses of technology and help organizations make high quality, joyful interactive work. My background as a visual artist, musician and dancer makes my work playful, experimental and creative and I thrive when collaborating with others.
+I believe in human-centered uses of technology and help organizations make high-quality, joyful interactive work. My background as a visual artist, musician and dancer makes my work playful, experimental and creative and I thrive when collaborating with others.
 
-I'm self-directed and a quick learner. I love people and sharing skills. I strive to be patient, approachable and a positive presence.
+I enjoy working in multi-disciplinary teams and sharing skills. I strive to be patient, approachable and a positive presence.
 
 # SKILLS
 
 {{< 
-cv-skills left="Shaders and Technical Art (Expert); C#, TypeScript, GLSL, Javascript, Python; Three.js, WebGL, WebGPU;  Agentic Coding (Codex/Claude CLI, Antigravity); UX, UI, Interaction Design; Game Design and Prototyping; Game Development; Graphic Design & Art Direction" 
-right="Unity (Expert); Houdini, Unreal (Basic);  Adobe CS, After Effects, Resolve, Affinity; 3D Modeling and Animation (Blender);  Git, Subversion, Github Actions, CL/CI; Processing, P5, openframeworks; Bash, RegExp; Arduino, Microcontrollers" 
+cv-skills left="Shaders and Technical Art (Expert); C#, TypeScript, GLSL, HLSL, JavaScript, Python; Three.js, WebGL, WebGPU, Compute Shaders; Agentic Coding (Codex/Claude CLI, Antigravity); UX, UI, Interaction Design, Game Development and Prototyping; Graphic Design & Art Direction" 
+right="Unity (Expert); Houdini, Unreal (Basic);  Adobe Creative Cloud, After Effects, Resolve, Affinity, Blender; Git, Subversion, CI/CD; Node, Cloudflare (Pages, D1, Durable Objects, R2), CLI tooling; Ableton Live" 
 >}}
 
-# EXPERIENCE
+# SELECTED EXPERIENCE
 
 
-<!--{{< cv-entry title="Browser-Based Creative Coding Toolset" date="2026" >}}
+{{< cv-entry title="Realtime Art and Creative Software with Agents" date="2026" >}}
 
-I built a personal creative coding framework as a way to explore ways to draw beautiful things in the browser.
+I have been using coding agents extensively for building creative tools, realtime graphics and games. Some of the things I've built include:
+* A painterly splats-based game with level editing tools
+* A prototype game about drawing roads and train tracks and watching a city simulation come alive
+* An artist-friendly stylized shader pipeline with interchangeable palettes
+* An audio stem-separation toolset for practicing music
+* WebGPU rendering experiments on path tracing, procedural clouds and signed distance field collisions
+* ComfyUI setups for running local models to explore almost-realtime image generation
 
-Integrating LLMs into my workflow I was able to quickly build features like automatically recompiling shaders as I type them to see changes in realtime, exposing variables as sliders immediately, and porting complex rendering algorithms like volumetrics.
+I'm excited about the possibilities of AI for expressive realtime art and creative software. 
 
-Stack: WebGL, TypeScript, three.js, GLSL, node, vite
-{{< /cv-entry >}}-->
+{{< /cv-entry >}}
+
+{{< cv-entry title="GLSL Course and Web Platform" date="2026" >}}
+
+I taught an online 10-week course on shaders for visual artists called [Shaders Demystified: Graphics code as material](https://byfernando.com/projects/shaderclass/) at NYC-based School for Poetic Computation.
+
+For the class I built a live GLSL coding platform for students, fully featured with a shader code editor with instant visual previews, code suggestions, collaborative code editing, student accounts, teaching examples and classroom administration.
+
+I leveraged coding agents to develop features as the class progressed, pushing changes live that students requested and adding tools to guide the learning.
+
+I open-sourced the full platform [on GitHub](https://github.com/fernantastic/shadertown) and [provide an online demo](https://shaderclass-demo.pages.dev).
+
+**Stack:** TypeScript, GLSL/WebGL2, Monaco Editor, Yjs collaborative editing over WebSockets, Cloudflare Pages, D1, Durable Objects and R2.
+{{< /cv-entry >}}
+
 
 {{< cv-entry title="Technical Art — Supernatural XR, Meta" date="2024 – 2025" >}}
 <!--### **Technical Art for Supernatural XR @ Meta (2024-2025)**-->
-I collaborated with a small team at [Supernatural](http://getsupernatural.com/) (Meta), providing Technical Art and Rapid Prototyping for an unannounced XR experience. My role involved quickly iterating on playable proof of concepts, designing new body-based interactions and delivering performant, beautiful visual effects. 
+I collaborated with a small team at [Supernatural](http://getsupernatural.com/) (Meta), providing Technical Art and Rapid Prototyping for an unannounced XR experience. 
+
+My role involved quickly iterating on playable proofs of concept, designing new body-based interactions and delivering performant, beautiful visual effects. 
 {{< /cv-entry >}}
 
+
+{{< cv-entry title="VR Technical Artist — Google" date="2017-2018" >}}
+<!--### **VR Technical Artist at Google (2017-2018, New York)**-->
+Tilt Brush is a VR application for drawing and sketching in 3D. 
+
+I joined the team at Google in San Francisco and New York to prototype interactions and develop new features. I developed templates and examples for using 3D drawings as games, stories and animations and had the chance to collaborate with the Arts & Culture team at Art Basel in HK. 
+
+I led the design of an [open-source toolset](https://github.com/googlevr/tilt-brush-toolkit) for visual artists, working with the development team and our users to build a robust Unity plugin.
+
+{{< /cv-entry >}}
+
+{{< cv-entry title="Interactive Artwork and Published Videogame  — PANORAMICAL" date="2012-2016" org="Co-creator, Lead Designer, Artist and Programmer." >}}
+<!--### ***PANORAMICAL*** **(2012-2016)**-->
+
+My biggest project to date, PANORAMICAL is a collection of kaleidoscopic interactive landscapes: part art installation, part musical instrument, released on PC & Mac in August 2015\.
+
+I oversaw the entire production, prototyped and produced intuitive interfaces for multiple devices (including MIDI controllers), implemented easy-to-use tools to facilitate improvisational feel-based content creation, managed guest artists to create special content, designed press material and programmed the game's functionality to work cross-platform.
+
+Showcased at 40+ museums, festivals and events around the world, including the **SFMOMA**, **SIGGRAPH**, the **EMP Museum**, and the **Independent Games Festival**.
+
+* Nominated for Grand Prize at AMAZE 2013, Berlin, Germany  
+* Nominated for Best Audio, Nuovo Award and Best Visual Design, Independent Games Festival at the Game Developers Conference 2016, San Francisco, CA  
+* Winner of Best Sound Design, AZPlay Festival 2015, Bilbao, Spain
+
+* [More information at the artwork's website](https://panoramical.pages.dev/)
+
+{{< /cv-entry >}}
+
+
+# EXPERIENCE
+
+{{< cv-entry title="Interactive Shader Studies — Hatchi" date="2026" >}}
+I developed twelve interactive shader studies for a client using my reusable graphics framework, with an iOS wrapper for mobile testing and demos.
+
+**Stack:** TypeScript, GLSL/WebGL2, Three.js.
+{{< /cv-entry >}}
 {{< cv-entry title="Creative Software for Mobile — *Doodle Studio*" date="2023" >}}
 <!--### **Doodle Studio, a games drawing app for iPad (2023)**-->
 I created a tool for iPad for creating 3D game worlds by drawing. It features procedural placing tools and intuitive UX for anyone to make game environments in a fun, easy way using a tablet and pencil. I developed a prototype for iOS.
@@ -57,7 +115,12 @@ I created a tool for iPad for creating 3D game worlds by drawing. It features pr
 
 {{< cv-entry title="VR Visual Effects — Stranger Things XR" date="2023" >}}
 <!--### **VR Visual Effects for Stranger Things XR (2023)**-->
-I provided visual effects for an XR experience for the Meta Quest 2/3 VR headset based on the [Stranger Things](https://www.meta.com/experiences/7803243026376133/) IP. I created effects using the headset's passthrough technology to break apart the walls around player's room.
+I provided visual effects for an XR experience for the Meta Quest 2/3 VR headset based on the [Stranger Things](https://www.meta.com/experiences/7803243026376133/) IP. I created effects using the headset's passthrough technology to break apart the walls around the player's room.
+{{< /cv-entry >}}
+
+{{< cv-entry title="VR Interactive Storytelling — Scatter" org="" date="2023" >}}
+<!--### **Interactive Storytelling for Scatter (2023, New York)**-->
+I helped implement an interactive art installation using volumetric video and VR.
 {{< /cv-entry >}}
 
 {{< cv-entry title="Interactive Music Video — *We Are OFK*" date="2022" >}}
@@ -70,11 +133,6 @@ I provided Technical Art work for the independent virtual-band videogame [*We Ar
 I was invited to produce an expressive, experimental game for the [Milan-based Triennale interactive exhibit](https://www.milanogamefestival.com/collection/). My piece *We Are Poems* is "a swim through the queerest region of deep space where its inhabitants float and gravitate in bountiful joyous explosions of light".
 {{< /cv-entry >}}
 
-{{< cv-entry title="VR Interactive Storytelling — Scatter" org="" date="2023" >}}
-<!--### **Interactive Storytelling for Scatter (2023, New York)**-->
-I helped implement an interactive art installation using volumetric video and VR.
-{{< /cv-entry >}}
-
 {{< cv-entry title="Prototypes for Holographic Displays — Looking Glass Factory" date="2018-2021" >}}
 <!--### **Prototypes for Holographic Displays at Looking Glass Factory (2018-2021, New York)**-->
 As client work for [Looking Glass Factory](https://lookingglassfactory.com) I prototyped new interactions and applications for their holographic display, including Leap Motion interactions, creative tools and renderers.
@@ -82,27 +140,21 @@ As client work for [Looking Glass Factory](https://lookingglassfactory.com) I pr
 
 {{< cv-entry title="R&D Interaction for Neural Interfaces — CTRL-Labs" date="2018" >}}
 <!--### **R\&D Interaction for Neural Interfaces at CTRL-Labs (2018, New York)**-->
-I prototyped interactive audiovisual environments using a neural interface for CTRL-Labs's custom hardware in New York City.
+I prototyped interactive audiovisual environments using a neural interface for CTRL-Labs' custom hardware in New York City.
 {{< /cv-entry >}}
 
 
-{{< cv-entry title="Commercial Plugins for the Unity game Editor" date="2018-2023" >}}
+{{< cv-entry title="Commercial Plugins for the Unity Editor" date="2018-2023" >}}
 <!--### **Editor Extensions for Unity (2018-2023)**-->
 I designed and developed [Doodle Studio 95\!](https://assetstore.unity.com/packages/tools/painting/doodle-studio-95-108263), a hand-drawn animation tool extension for the Unity Editor to quickly create animated 2D assets without external software, released on the Unity Asset Store.  
-I also co-created **Raymarching Toolkit for Unity**, a plugin for for working with raymarching, a novel rendering technique, without having to code, using visual components and tools to manipulate beautiful mathematical shapes and fractals. The plugin was available in the Unity Asset Store as a commercial package.
+I also co-created **Raymarching Toolkit for Unity**, a plugin for working with raymarching, a novel rendering technique, without having to code, using visual components and tools to manipulate beautiful mathematical shapes and fractals. The plugin was available in the Unity Asset Store as a commercial package.
 {{< /cv-entry >}}
 
-{{< cv-entry title="VR Multiplayer Protoypes — Normal VR" date="2018" >}}
+{{< cv-entry title="VR Multiplayer Prototypes — Normal VR" date="2018" >}}
 <!--### **VR Multiplayer Protoypes at Normal VR (2018, New York)**-->
 I prototyped multiplayer interactions for [Half \+ Half](https://www.meta.com/en-gb/experiences/2035353573194060/), a multiplayer game about fun and connection for the Meta Quest.
 {{< /cv-entry >}}
 
-{{< cv-entry title="VR Technical Artist — Google" date="2017-2018" >}}
-<!--### **VR Technical Artist at Google (2017-2018, New York)**-->
-Tilt Brush is a VR application for drawing and sketching in 3D. 
-
-I joined the team at Google in San Francisco and New York to prototype interactions and develop an [open-source toolset](https://github.com/googlevr/tilt-brush-toolkit) for importing content into Unity. I developed templates and examples for using 3D drawings as games, stories and animations.
-{{< /cv-entry >}}
 
 {{< cv-entry title="VR Prototypes for the HTC Vive headset" date="2016" >}}
 <!--### **VR Prototypes for the HTC Vive headset (2016)**-->
@@ -113,26 +165,9 @@ I prototyped applications in room-scale VR for experiential audiovisual experien
 {{< /cv-entry >}}
 
 
-
-{{< cv-entry title="Interactive Artwork and Published Videogame  — PANORAMICAL" date="2012-2016" org="Co-creator, Lead Designer, Artist and Programmer." >}}
-<!--### ***PANORAMICAL*** **(2012-2016)**-->
-[Website](https://byfernando.com/panoramical_2025/)
-
-My biggest project to date, PANORAMICAL is a collection of interactive abstract musical landscapes, released on PC & Mac in August 2015\.
-
-I oversaw the entire production, prototyped and produced intuitive interfaces for multiple devices (including MIDI controllers), implemented easy-to-use tools to facilitate improvisational feel-based content creation, worked with guest artists to create special content, designed press material and programmed the game's functionality to work cross-platform.
-
-Showcased at 40+ museums, festivals and events around the world, including the **SF MoMA**, **SIGGRAPH**, the **EMP Museum**, and the **Independent Games Festival**.
-
-* Nominated for Grand Prize at AMAZE 2013, Berlin, Germany  
-* Nominated for Best Audio, Nuovo Award and Best Visual Design, Independent Games Festival at the Games Developers Conference 2016, San Francisco, CA  
-* Winner of Best Sound Design, AZPlay Festival 2015, Bilbao, Spain
-{{< /cv-entry >}}
-
-
 {{< cv-entry title="Procedural Water Effects — *Wheels Of Aurelia*" date="2016" >}}
 <!--### **Procedural Water Effects for *Wheels Of Aurelia* (2016)**-->
-I was hired to create a foam and shore water effect with an intuitive authoring interface for tweaking parameters, for the game 2016 narrative driving game [*Wheels of Aurelia*](https://store.steampowered.com/app/508740/Wheels_of_Aurelia/).
+I was hired to create a foam and shore water effect with an intuitive authoring interface for tweaking parameters, for the 2016 narrative driving game [*Wheels of Aurelia*](https://store.steampowered.com/app/508740/Wheels_of_Aurelia/).
 {{< /cv-entry >}}
 
 {{< cv-entry title="Trigger-based Tools for Visual Programming  —  *Oikosludi Project*" date="2016" >}}
@@ -174,7 +209,7 @@ I worked as a Game Designer, involved in over 18 published game projects for PC,
 # SPEAKING
 
 **Panelist - Tech Toolbox** - 2018  
-*GDC Games Developer Conference*, San Francisco, CA. ([Video](https://www.gdcvault.com/play/1025002/Tech))
+*GDC Game Developers Conference*, San Francisco, CA. ([Video](https://www.gdcvault.com/play/1025002/Tech))
 
 **Talk - Doodle Studio Pro 95: an Animation Tool** - 2017  
 *Fantastic Arcade*, Austin, TX
@@ -183,7 +218,7 @@ I worked as a Game Designer, involved in over 18 published game projects for PC,
 *Killscreen Festival*, New York
 
 **Talk - Playful Tools For Abstract Worlds: Creating PANORAMICAL** - 2016  
-*Indiecade East*, New York
+*IndieCade East*, New York
 
 **Talk - Discovering the audiochromatic cosmology of PANORAMICAL** - 2015  
 *SIGGRAPH*, Los Angeles
@@ -200,8 +235,8 @@ I worked as a Game Designer, involved in over 18 published game projects for PC,
 **Guest Speaker - NYU Game Center**  
 *New York*. Prof. Toni Pizza's class.
 
-**Guest Speaker - Parsons School Of Design**  
-*New York*. Prof. Coleen Macklin's class.
+**Guest Speaker - Parsons School of Design**  
+*New York*. Prof. Colleen Macklin's class.
 
 # TEACHING
 
@@ -241,4 +276,4 @@ I worked as a Game Designer, involved in over 18 published game projects for PC,
 
 # MISC
 
-I'm authorized to live and work in the United States and the EU.
+I'm authorized to live and work in the United States and the EU without sponsorship.
