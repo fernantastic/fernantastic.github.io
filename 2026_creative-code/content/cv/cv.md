@@ -65,15 +65,15 @@ I open-sourced the full platform [on GitHub](https://github.com/fernantastic/sha
 {{< /cv-entry >}}
 
 
-{{< cv-entry title="Technical Art — Supernatural XR, Meta" date="2024 – 2025" >}}
+{{< cv-entry title="Technical Art — Supernatural XR, Meta (Contractor)" date="2024 – 2025" >}}
 <!--### **Technical Art for Supernatural XR @ Meta (2024-2025)**-->
-I collaborated with a small team at [Supernatural](http://getsupernatural.com/) (Meta), providing Technical Art and Rapid Prototyping for an unannounced XR experience. 
+I collaborated with a small team at [Supernatural](http://getsupernatural.com/) (Meta, via Gravity Media), providing Technical Art and Rapid Prototyping for an unannounced XR experience. 
 
 My role involved quickly iterating on playable proofs of concept, designing new body-based interactions and delivering performant, beautiful visual effects. 
 {{< /cv-entry >}}
 
 
-{{< cv-entry title="VR Technical Artist — Google" date="2017-2018" >}}
+{{< cv-entry title="VR Technical Artist — Google (via Adecco)" date="2016-2017" >}}
 <!--### **VR Technical Artist at Google (2017-2018, New York)**-->
 Tilt Brush is a VR application for drawing and sketching in 3D. 
 
@@ -133,12 +133,12 @@ I provided Technical Art work for the independent virtual-band videogame [*We Ar
 I was invited to produce an expressive, experimental game for the [Milan-based Triennale interactive exhibit](https://www.milanogamefestival.com/collection/). My piece *We Are Poems* is "a swim through the queerest region of deep space where its inhabitants float and gravitate in bountiful joyous explosions of light".
 {{< /cv-entry >}}
 
-{{< cv-entry title="Prototypes for Holographic Displays — Looking Glass Factory" date="2018-2021" >}}
+{{< cv-entry title="Prototypes for Holographic Displays — Looking Glass Factory (Contractor)" date="2018-2021" >}}
 <!--### **Prototypes for Holographic Displays at Looking Glass Factory (2018-2021, New York)**-->
 As client work for [Looking Glass Factory](https://lookingglassfactory.com) I prototyped new interactions and applications for their holographic display, including Leap Motion interactions, creative tools and renderers.
 {{< /cv-entry >}}
 
-{{< cv-entry title="R&D Interaction for Neural Interfaces — CTRL-Labs" date="2018" >}}
+{{< cv-entry title="R&D Interaction for Neural Interfaces — CTRL-Labs (Contractor)" date="2018" >}}
 <!--### **R\&D Interaction for Neural Interfaces at CTRL-Labs (2018, New York)**-->
 I prototyped interactive audiovisual environments using a neural interface for CTRL-Labs' custom hardware in New York City.
 {{< /cv-entry >}}
